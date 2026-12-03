@@ -1,0 +1,15 @@
+{
+  "name": "get-post-router",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Express API with GET and POST routes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "mongoose": "^9.13.2"
+  }
+}
